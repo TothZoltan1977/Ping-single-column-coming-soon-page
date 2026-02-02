@@ -1,0 +1,192 @@
+@import url("https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&display=swap");
+
+body {
+  font-family: "Libre Franklin", sans-serif;
+}
+
+/*Head*/
+.head_logo {
+  text-align: center;
+}
+
+.head_logo p {
+  font-size: 2.8rem;
+  color: rgb(138, 138, 138);
+}
+
+.head_logo b {
+  color: black;
+}
+
+.head_logo img {
+  margin-top: 50px;
+}
+
+.text_subtitle {
+  font-size: 18px;
+  text-align: center;
+}
+/*Head*/
+
+/*Search*/
+.search_section {
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.search_form input {
+  width: 350px;
+  height: 50px;
+  border-radius: 25px;
+  border: none;
+  border: 1px solid #a2bedf;
+  padding: 0 60px;
+}
+
+.search_form ::placeholder {
+  padding: 30px;
+  font-size: 16px;
+  color: #a7a7a7;
+}
+
+button {
+  background-color: #4d7bf3;
+  color: white;
+  font-size: 16px;
+  width: 200px;
+  height: 50px;
+  border: none;
+  border-radius: 25px;
+}
+button:hover {
+  background-color: #6f96f8;
+  transition: 0.3s ease-out;
+  cursor: pointer;
+}
+/*Search*/
+
+/*image_page*/
+
+.container {
+  width: 65%;
+  margin: 0 auto;
+}
+
+.image_page {
+  display: flex;
+  justify-content: center;
+}
+
+.image_page img {
+  margin-top: 50px;
+  width: 55%;
+}
+
+/*image_page*/
+
+/*footer*/
+
+.footer_section {
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.footer_text {
+  display: flex; /* vízszintesen egymás mellé */
+  gap: 20px; /* távolság az ikonok között */
+  align-items: center;
+}
+
+.icon-facebook {
+  width: 15px;
+  height: 15px;
+  border-radius: 50px;
+  background-color: rgb(255, 255, 255);
+  padding: 10px;
+  border: 1px solid #a9cef0;
+  color: #1877f2; /* Facebook kék */
+}
+.icon-twitter {
+  width: 15px;
+  height: 15px;
+  border-radius: 50px;
+  background-color: rgb(255, 255, 255);
+  padding: 10px;
+  border: 1px solid #a9cef0;
+  color: #1877f2; /* Facebook kék */
+}
+
+.icon-instagram {
+  width: 15px;
+  height: 15px;
+  border-radius: 50px;
+  background-color: rgb(255, 255, 255);
+  padding: 10px;
+  border: 1px solid #a9cef0;
+  color: #1877f2; /* Facebook kék */
+}
+.icon-facebook:hover {
+  color: #ffffff;
+  background-color: #1877f2;
+  transition: 0.3s ease-out;
+}
+
+.icon-twitter:hover {
+  color: #ffffff;
+  background-color: #1877f2;
+  transition: 0.3s ease-out;
+}
+
+.icon-instagram:hover {
+  color: #ffffff;
+  background-color: #1877f2;
+  transition: 0.3s ease-out;
+}
+
+.copy_text {
+  text-align: center;
+  color: #a7a7a7;
+  font-size: 14px;
+}
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+/*footer*/
+
+/*Responsive*/
+@media (max-width: 800px) {
+  .search_form input {
+    width: 120px;
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+  }
+  button {
+    width: 240px;
+    position: relative;
+  }
+}
+
+@media (max-width: 300px) {
+  .search_form input {
+    width: 60px;
+    position: relative;
+  }
+  button {
+    width: 180px;
+  }
+
+  .head_logo p {
+    font-size: 1.5rem;
+  }
+}
+/*Responsive*/
